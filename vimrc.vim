@@ -36,7 +36,7 @@ nnoremap gi <Cmd>lua require('vscode-neovim').call('editor.action.goToImplementa
 nnoremap <leader>cn <Cmd>lua require('vscode-neovim').call('editor.action.rename')<CR>
 
 " Error navigation
-nnoremap <leader>d <Cmd>lua require('vscode-neovim').call('editor.action.marker.next')<CR>
-nnoremap <leader>D <Cmd>lua require('vscode-neovim').call('editor.action.marker.prev')<CR>
-nnoremap <leader>e <Cmd>lua require('vscode-neovim').call('workbench.actions.view.problems')<CR>
+nnoremap <leader>e <Cmd>lua require('vscode-neovim').call('editor.action.marker.next')<CR>
+nnoremap <leader>E <Cmd>lua require('vscode-neovim').call('editor.action.marker.prev')<CR>
+nnoremap <leader>p <Cmd>lua require('vscode-neovim').call('workbench.actions.view.problems')<CR>
 nnoremap <leader>f <Cmd>lua require('vscode-neovim').call('editor.action.quickFix')<CR>
