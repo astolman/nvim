@@ -40,3 +40,9 @@ nnoremap <leader>e <Cmd>lua require('vscode-neovim').call('editor.action.marker.
 nnoremap <leader>E <Cmd>lua require('vscode-neovim').call('editor.action.marker.prev')<CR>
 nnoremap <leader>p <Cmd>lua require('vscode-neovim').call('workbench.actions.view.problems')<CR>
 nnoremap <leader>f <Cmd>lua require('vscode-neovim').call('editor.action.quickFix')<CR>
+
+" Searching
+set ignorecase
+set smartcase
+nnoremap * /\C\<<C-R><C-W>\><CR>
+nnoremap # ?\C\<<C-R><C-W>\><CR>
